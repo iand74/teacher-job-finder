@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:36:57Z",
+ "updated": "2026-12-03T08:36:37Z",
  "jobs": [
   {
    "title": "Reception Teacher",
@@ -37,6 +37,45 @@
    "extra": "Part time, starts March 2027. Apply via the Delta Trust careers site; visits by appointment on 01977 722458.",
    "url": "https://www.tes.com/jobs/vacancy/primary-teacher-knottingley-2362846",
    "alt": "https://deltatrust.org.uk/careers-with-delta/",
+   "approx": true
+  },
+  {
+   "title": "KS1 Teacher (Maternity Cover)",
+   "school": "Thornbury Primary Leadership Academy",
+   "place": "Dick Lane, Bradford BD3 7AU",
+   "ll": [
+    53.795,
+    -1.712
+   ],
+   "pattern": "Maternity cover",
+   "contract": "Fixed term to 28 Jan 2028 (maternity cover)",
+   "salary": "MPS/UPS (£34,069 – £52,835), pro rata £20,441 – £31,701",
+   "closes": "2026-12-13T23:59",
+   "closesTxt": "Sun 13 Dec, midnight",
+   "about": "A 3–11 primary with a nursery in east Bradford, part of Star Academies since 2018 and designated a leadership academy. Ofsted rated it Good in September 2022, with two areas judged Outstanding.",
+   "extra": "Part time, starts 22 Feb 2027 or sooner. Interviews in January (TBC). Apply via Star Academies' Jobtrain page; informal chat on 01274 665812.",
+   "url": "https://www.tes.com/jobs/vacancy/ks1-teacher-maternity-cover-bradford-2363735",
+   "alt": "https://www.jobtrain.co.uk/starcareers/Job/JobDetail?isPreview=Yes&jobid=13712&advert=external&source=tes",
+   "web": "https://www.thornburyprimary.com/",
+   "approx": true
+  },
+  {
+   "title": "Primary Teacher (KS1/KS2 SEND Nurture Class)",
+   "school": "Dixons Silver Springs Primary",
+   "place": "Ridge Hill, Stalybridge, Tameside",
+   "ll": [
+    53.487,
+    -2.065
+   ],
+   "pattern": "Full time",
+   "contract": "Permanent",
+   "salary": "MPS/UPS",
+   "closes": "2026-12-11T23:59",
+   "closesTxt": "Fri 11 Dec",
+   "about": "A two-form-entry mainstream primary in the Ridge Hill area of Tameside, part of Dixons Academies Trust (16 schools and a college across Bradford, Leeds, Liverpool and Greater Manchester). It opened an EYFS/KS1 resource base with 30 SEND places in September 2025; this post teaches its nurture class.",
+   "extra": "Starts 22 Feb 2027. School visits 8 Dec, interviews 17 Dec. Apply via the Dixons webrecruitment link; enquiries to Elizabeth Burford on 0161 338 2475.",
+   "url": "https://www.tes.com/jobs/vacancy/primary-teacher-ks1-ks2-send-nurture-class-dixons-silver-springs-primary-greater-manchester-2364888",
+   "alt": "https://www.joindixonsat.com/70/vacancies",
    "approx": true
   }
  ]
