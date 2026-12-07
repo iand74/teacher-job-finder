@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T08:39:53Z",
+ "updated": "2026-12-07T08:44:00Z",
  "jobs": [
   {
    "title": "Reception Teacher",
@@ -76,6 +76,122 @@
    "extra": "Starts 22 Feb 2027. School visits 8 Dec, interviews 17 Dec. Apply via the Dixons webrecruitment link; enquiries to Elizabeth Burford on 0161 338 2475.",
    "url": "https://www.tes.com/jobs/vacancy/primary-teacher-ks1-ks2-send-nurture-class-dixons-silver-springs-primary-greater-manchester-2364888",
    "alt": "https://www.joindixonsat.com/70/vacancies",
+   "approx": true
+  },
+  {
+   "title": "Class Teacher",
+   "school": "St Patrick's Catholic Primary School",
+   "place": "Foxholes Road, Rochdale OL12 0ET",
+   "ll": [
+    53.627,
+    -2.148
+   ],
+   "pattern": "Full time",
+   "contract": "Fixed term (end date not stated)",
+   "salary": "MPS–UPS (£34,069 – £52,835)",
+   "closes": "2026-12-13T23:59",
+   "closesTxt": "Sun 13 Dec",
+   "about": "A one-and-a-half-form-entry Catholic primary in Rochdale with mixed-age classes, part of the STOCCAT trust. The advert says it was judged Good with Outstanding elements in November 2023.",
+   "extra": "32.5 hours, starts as soon as possible. Year group not stated; interview dates to be confirmed. Apply online via the trust portal.",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-rochdale-2365801",
+   "alt": "https://ce1057li.webitrent.com/ce1057li_webrecruitment/wrd/run/ETREC179GF.open?WVID=38983700Dm&VACANCY_ID=2315772MGy",
+   "fixed": true,
+   "approx": true
+  },
+  {
+   "title": "KS2 Teacher (maternity cover)",
+   "school": "St John Fisher Catholic Primary School",
+   "place": "Stanycliffe Lane, Middleton, Manchester M24 2PB",
+   "ll": [
+    53.561,
+    -2.187
+   ],
+   "pattern": "Maternity cover",
+   "contract": "Fixed term (maternity cover)",
+   "salary": "MPS1–MPS6, actual salary £17,034.50 – £23,470",
+   "closes": "2026-12-09T23:59",
+   "closesTxt": "Wed 9 Dec",
+   "about": "A Catholic primary in Middleton, part of the STOCCAT trust. The post is in Key Stage 2.",
+   "extra": "Not suitable for an ECT. Tes lists it as both full and part time, so check the hours. Interviews Mon 14 Dec; visits via the office on 0161 643 3271.",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-ks2-rochdale-2362818",
+   "alt": "https://ce1057li.webitrent.com/ce1057li_webrecruitment/wrd/run/ETREC179GF.open?WVID=38983700Dm&VACANCY_ID=9988112Pl8",
+   "approx": true
+  },
+  {
+   "title": "Class Teacher (Maternity Cover)",
+   "school": "St Bernadette's RC Primary School",
+   "place": "Abingdon Avenue, Whitefield, Manchester M45 8PT",
+   "ll": [
+    53.549,
+    -2.283
+   ],
+   "pattern": "Maternity cover",
+   "contract": "Fixed term (maternity cover)",
+   "salary": "M1–UPS3 (£34,069 – £52,835)",
+   "closes": "2027-01-11T23:59",
+   "closesTxt": "Mon 11 Jan",
+   "about": "A one-and-a-half-form-entry Catholic primary with a nursery in Whitefield, near Bury. It is part of the STOCCAT trust.",
+   "extra": "Full time (32.5 hours), starts 17 April 2027. Interviews week of 18 Jan. Apply online only; school office 0161 766 6098.",
+   "url": "https://www.tes.com/jobs/vacancy/class-teacher-maternity-cover-bury-2365552",
+   "alt": "https://ce1057li.webitrent.com/ce1057li_webrecruitment/wrd/run/ETREC179GF.open?WVID=38983700Dm&VACANCY_ID=1771452SMD",
+   "approx": true
+  },
+  {
+   "title": "Year 6 Teacher (Fridays only)",
+   "school": "St Gregory's RC Primary School",
+   "place": "Presto Street, Farnworth, Bolton BL4 8AJ",
+   "ll": [
+    53.548,
+    -2.391
+   ],
+   "pattern": "Part time",
+   "contract": "Fixed term (end date not stated)",
+   "salary": "MPS–UPS, actual £6,813.80 – £10,567 (FTE £34,069 – £52,835)",
+   "closes": "2026-12-09T23:59",
+   "closesTxt": "Wed 9 Dec",
+   "about": "A Catholic primary academy in Farnworth, Bolton, part of the STOCCAT trust. The post covers Year 6 one day a week.",
+   "extra": "One day a week (Fridays), starts as soon as possible. Apply online via the trust portal.",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-bolton-2363221",
+   "alt": "https://ce1057li.webitrent.com/ce1057li_webrecruitment/wrd/run/ETREC179GF.open?WVID=38983700Dm&VACANCY_ID=7151502Pl8",
+   "approx": true
+  },
+  {
+   "title": "Primary Teacher (0.5 FTE)",
+   "school": "Halfpenny Lane Junior Infant and Nursery School",
+   "place": "Halfpenny Lane, Pontefract WF8 4BW",
+   "ll": [
+    53.686,
+    -1.322
+   ],
+   "pattern": "Part time",
+   "contract": "Permanent",
+   "salary": "£17,034 – £26,417 (FTE £34,068 – £52,835)",
+   "closes": "2026-12-11T23:59",
+   "closesTxt": "Fri 11 Dec",
+   "about": "A larger-than-average, two-form-entry primary in Pontefract, part of Ark Schools. The advert says Ofsted rated it Outstanding in all areas, with 93% combined KS2 results in reading, writing and maths.",
+   "extra": "Working pattern to be agreed; ECTs welcome. Visits: 01977 703270 or admin@arkhalfpennylane.org.uk. Apply via the Ark recruitment page.",
+   "url": "https://www.tes.com/jobs/vacancy/primary-teacher-0-5-fte-pontefract-2338704",
+   "alt": "https://recruit.sampeople.co.uk/Jobboard/Vacancy/Details?campaignref=SCH-PAT-0792#attachments",
+   "web": "https://arkhalfpennylane.org.uk/",
+   "approx": true
+  },
+  {
+   "title": "Class Teacher",
+   "school": "Little London Academy",
+   "place": "Meanwood Street, Leeds LS7 1SR",
+   "ll": [
+    53.809,
+    -1.545
+   ],
+   "pattern": "Full time",
+   "contract": "Permanent",
+   "salary": "MPR/UPR",
+   "closes": "2027-11-09T23:59",
+   "closesTxt": "date unclear (Tes shows 9 Nov 2027)",
+   "about": "An academy just north of Leeds city centre with its own nursery, part of The GORSE Academies Trust since February 2024.",
+   "extra": "The advert gives no firm closing date, so check with the school before applying: 0113 244 2457 or Recruitment@littlelondon.leeds.sch.uk. ECTs eligible; start date to be agreed.",
+   "url": "https://www.tes.com/jobs/vacancy/class-teacher-leeds-2358594",
+   "alt": "https://www.tgat.org.uk/jobs",
    "approx": true
   }
  ]
