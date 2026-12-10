@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-09T08:36:51Z",
+ "updated": "2026-12-10T08:40:58Z",
  "jobs": [
-  {
-   "title": "Class Teacher",
-   "school": "Brambles Primary Academy",
-   "place": "Cambridge Road, Huddersfield HD1 5BU",
-   "ll": [
-    53.6522,
-    -1.7875
-   ],
-   "pattern": "Full time",
-   "contract": "Permanent",
-   "salary": "MPS (£34,068 – £46,937)",
-   "closes": "2027-01-04T09:00",
-   "closesTxt": "Mon 4 Jan, 9am",
-   "about": "A two-form-entry primary for ages 4–11 in a purpose-built building near Huddersfield town centre, with a Forest School, immersion room and dance studio. It is part of South Pennine Academies (11 schools across Calderdale, Kirklees and Oldham), and the school says Ofsted graded it Good in all areas in January 2023.",
-   "extra": "Starts as soon as possible; year group not stated. Suitable for ECTs. Interviews Wed 13 Jan. Apply online via MyNewTerm; contact Zakia Akhtar on 01484 240338.",
-   "url": "https://mynewterm.com/jobs/145236/EDV-2026-BPA-62414",
-   "web": "https://www.bramblesprimaryacademy.org/"
-  },
   {
    "title": "Year 5 Teacher",
    "school": "Park Road Junior, Infant and Nursery School",
@@ -39,43 +21,6 @@
    "fixed": true
   },
   {
-   "title": "KS2 Teacher (part time)",
-   "school": "Morley Place Academy",
-   "place": "Old Road, Conisbrough, Doncaster DN12 3LZ",
-   "ll": [
-    53.4813,
-    -1.2375
-   ],
-   "pattern": "Part time",
-   "contract": "Permanent",
-   "salary": "MPR/UPS (£34,069 – £52,835 FTE), pro rata",
-   "closes": "2026-12-15T23:59",
-   "closesTxt": "Tue 15 Dec",
-   "about": "A Key Stage 2 academy in Conisbrough, part of Delta Academies Trust. It takes a growth mindset approach, holds the School Games Gold Mark and says its recent results are its strongest ever.",
-   "extra": "Hours not stated; starts as soon as possible. Call 01709 302340 to discuss the post or arrange a visit. Apply via Tes.",
-   "url": "https://www.tes.com/jobs/vacancy/ks2-teacher-doncaster-2366392"
-  },
-  {
-   "title": "KS1 Teacher (Maternity Cover)",
-   "school": "Thornbury Primary Leadership Academy",
-   "place": "Dick Lane, Bradford BD3 7AU",
-   "ll": [
-    53.795,
-    -1.712
-   ],
-   "pattern": "Maternity cover",
-   "contract": "Fixed term to 28 Jan 2028 (maternity cover)",
-   "salary": "MPS/UPS (£34,069 – £52,835), pro rata £20,441 – £31,701",
-   "closes": "2026-12-13T23:59",
-   "closesTxt": "Sun 13 Dec, midnight",
-   "about": "A 3–11 primary with a nursery in east Bradford, part of Star Academies since 2018 and designated a leadership academy. Ofsted rated it Good in September 2022, with two areas judged Outstanding.",
-   "extra": "Part time, starts 22 Feb 2027 or sooner. Interviews in January (TBC). Apply via Star Academies' Jobtrain page; informal chat on 01274 665812.",
-   "url": "https://www.tes.com/jobs/vacancy/ks1-teacher-maternity-cover-bradford-2363735",
-   "alt": "https://www.jobtrain.co.uk/starcareers/Job/JobDetail?isPreview=Yes&jobid=13712&advert=external&source=tes",
-   "web": "https://www.thornburyprimary.com/",
-   "approx": true
-  },
-  {
    "title": "Primary Teacher (KS1/KS2 SEND Nurture Class)",
    "school": "Dixons Silver Springs Primary",
    "place": "Ridge Hill, Stalybridge, Tameside",
@@ -92,83 +37,6 @@
    "extra": "Starts 22 Feb 2027. School visits 8 Dec, interviews 17 Dec. Apply via the Dixons webrecruitment link; enquiries to Elizabeth Burford on 0161 338 2475.",
    "url": "https://www.tes.com/jobs/vacancy/primary-teacher-ks1-ks2-send-nurture-class-dixons-silver-springs-primary-greater-manchester-2364888",
    "alt": "https://www.joindixonsat.com/70/vacancies",
-   "approx": true
-  },
-  {
-   "title": "Class Teacher",
-   "school": "St Patrick's Catholic Primary School",
-   "place": "Foxholes Road, Rochdale OL12 0ET",
-   "ll": [
-    53.627,
-    -2.148
-   ],
-   "pattern": "Full time",
-   "contract": "Fixed term (end date not stated)",
-   "salary": "MPS–UPS (£34,069 – £52,835)",
-   "closes": "2026-12-13T23:59",
-   "closesTxt": "Sun 13 Dec",
-   "about": "A one-and-a-half-form-entry Catholic primary in Rochdale with mixed-age classes, part of the STOCCAT trust. The advert says it was judged Good with Outstanding elements in November 2023.",
-   "extra": "32.5 hours, starts as soon as possible. Year group not stated; interview dates to be confirmed. Apply online via the trust portal.",
-   "url": "https://www.tes.com/jobs/vacancy/teacher-rochdale-2365801",
-   "alt": "https://ce1057li.webitrent.com/ce1057li_webrecruitment/wrd/run/ETREC179GF.open?WVID=38983700Dm&VACANCY_ID=2315772MGy",
-   "fixed": true,
-   "approx": true
-  },
-  {
-   "title": "KS2 Teacher (maternity cover)",
-   "school": "St John Fisher Catholic Primary School",
-   "place": "Stanycliffe Lane, Middleton, Manchester M24 2PB",
-   "ll": [
-    53.561,
-    -2.187
-   ],
-   "pattern": "Maternity cover",
-   "contract": "Fixed term (maternity cover)",
-   "salary": "MPS1–MPS6, actual salary £17,034.50 – £23,470",
-   "closes": "2026-12-09T23:59",
-   "closesTxt": "Wed 9 Dec",
-   "about": "A Catholic primary in Middleton, part of the STOCCAT trust. The post is in Key Stage 2.",
-   "extra": "Not suitable for an ECT. Tes lists it as both full and part time, so check the hours. Interviews Mon 14 Dec; visits via the office on 0161 643 3271.",
-   "url": "https://www.tes.com/jobs/vacancy/teacher-ks2-rochdale-2362818",
-   "alt": "https://ce1057li.webitrent.com/ce1057li_webrecruitment/wrd/run/ETREC179GF.open?WVID=38983700Dm&VACANCY_ID=9988112Pl8",
-   "approx": true
-  },
-  {
-   "title": "Class Teacher (Maternity Cover)",
-   "school": "St Bernadette's RC Primary School",
-   "place": "Abingdon Avenue, Whitefield, Manchester M45 8PT",
-   "ll": [
-    53.549,
-    -2.283
-   ],
-   "pattern": "Maternity cover",
-   "contract": "Fixed term (maternity cover)",
-   "salary": "M1–UPS3 (£34,069 – £52,835)",
-   "closes": "2027-01-11T23:59",
-   "closesTxt": "Mon 11 Jan",
-   "about": "A one-and-a-half-form-entry Catholic primary with a nursery in Whitefield, near Bury. It is part of the STOCCAT trust.",
-   "extra": "Full time (32.5 hours), starts 17 April 2027. Interviews week of 18 Jan. Apply online only; school office 0161 766 6098.",
-   "url": "https://www.tes.com/jobs/vacancy/class-teacher-maternity-cover-bury-2365552",
-   "alt": "https://ce1057li.webitrent.com/ce1057li_webrecruitment/wrd/run/ETREC179GF.open?WVID=38983700Dm&VACANCY_ID=1771452SMD",
-   "approx": true
-  },
-  {
-   "title": "Year 6 Teacher (Fridays only)",
-   "school": "St Gregory's RC Primary School",
-   "place": "Presto Street, Farnworth, Bolton BL4 8AJ",
-   "ll": [
-    53.548,
-    -2.391
-   ],
-   "pattern": "Part time",
-   "contract": "Fixed term (end date not stated)",
-   "salary": "MPS–UPS, actual £6,813.80 – £10,567 (FTE £34,069 – £52,835)",
-   "closes": "2026-12-09T23:59",
-   "closesTxt": "Wed 9 Dec",
-   "about": "A Catholic primary academy in Farnworth, Bolton, part of the STOCCAT trust. The post covers Year 6 one day a week.",
-   "extra": "One day a week (Fridays), starts as soon as possible. Apply online via the trust portal.",
-   "url": "https://www.tes.com/jobs/vacancy/teacher-bolton-2363221",
-   "alt": "https://ce1057li.webitrent.com/ce1057li_webrecruitment/wrd/run/ETREC179GF.open?WVID=38983700Dm&VACANCY_ID=7151502Pl8",
    "approx": true
   },
   {
@@ -192,6 +60,119 @@
    "approx": true
   },
   {
+   "title": "KS1 Teacher (Maternity Cover)",
+   "school": "Thornbury Primary Leadership Academy",
+   "place": "Dick Lane, Bradford BD3 7AU",
+   "ll": [
+    53.795,
+    -1.712
+   ],
+   "pattern": "Maternity cover",
+   "contract": "Fixed term to 28 Jan 2028 (maternity cover)",
+   "salary": "MPS/UPS (£34,069 – £52,835), pro rata £20,441 – £31,701",
+   "closes": "2026-12-13T23:59",
+   "closesTxt": "Sun 13 Dec, midnight",
+   "about": "A 3–11 primary with a nursery in east Bradford, part of Star Academies since 2018 and designated a leadership academy. Ofsted rated it Good in September 2022, with two areas judged Outstanding.",
+   "extra": "Part time, starts 22 Feb 2027 or sooner. Interviews in January (TBC). Apply via Star Academies' Jobtrain page; informal chat on 01274 665812.",
+   "url": "https://www.tes.com/jobs/vacancy/ks1-teacher-maternity-cover-bradford-2363735",
+   "alt": "https://www.jobtrain.co.uk/starcareers/Job/JobDetail?isPreview=Yes&jobid=13712&advert=external&source=tes",
+   "web": "https://www.thornburyprimary.com/",
+   "approx": true
+  },
+  {
+   "title": "Class Teacher",
+   "school": "St Patrick's Catholic Primary School",
+   "place": "Foxholes Road, Rochdale OL12 0ET",
+   "ll": [
+    53.627,
+    -2.148
+   ],
+   "pattern": "Full time",
+   "contract": "Fixed term (end date not stated)",
+   "salary": "MPS–UPS (£34,069 – £52,835)",
+   "closes": "2026-12-13T23:59",
+   "closesTxt": "Sun 13 Dec",
+   "about": "A one-and-a-half-form-entry Catholic primary in Rochdale with mixed-age classes, part of the STOCCAT trust. The advert says it was judged Good with Outstanding elements in November 2023.",
+   "extra": "32.5 hours, starts as soon as possible. Year group not stated; interview dates to be confirmed. Apply online via the trust portal.",
+   "url": "https://www.tes.com/jobs/vacancy/teacher-rochdale-2365801",
+   "alt": "https://ce1057li.webitrent.com/ce1057li_webrecruitment/wrd/run/ETREC179GF.open?WVID=38983700Dm&VACANCY_ID=2315772MGy",
+   "fixed": true,
+   "approx": true
+  },
+  {
+   "title": "KS2 Teacher (part time)",
+   "school": "Morley Place Academy",
+   "place": "Old Road, Conisbrough, Doncaster DN12 3LZ",
+   "ll": [
+    53.4813,
+    -1.2375
+   ],
+   "pattern": "Part time",
+   "contract": "Permanent",
+   "salary": "MPR/UPS (£34,069 – £52,835 FTE), pro rata",
+   "closes": "2026-12-15T23:59",
+   "closesTxt": "Tue 15 Dec",
+   "about": "A Key Stage 2 academy in Conisbrough, part of Delta Academies Trust. It takes a growth mindset approach, holds the School Games Gold Mark and says its recent results are its strongest ever.",
+   "extra": "Hours not stated; starts as soon as possible. Call 01709 302340 to discuss the post or arrange a visit. Apply via Tes.",
+   "url": "https://www.tes.com/jobs/vacancy/ks2-teacher-doncaster-2366392"
+  },
+  {
+   "title": "Class Teacher",
+   "school": "Brambles Primary Academy",
+   "place": "Cambridge Road, Huddersfield HD1 5BU",
+   "ll": [
+    53.6522,
+    -1.7875
+   ],
+   "pattern": "Full time",
+   "contract": "Permanent",
+   "salary": "MPS (£34,068 – £46,937)",
+   "closes": "2027-01-04T09:00",
+   "closesTxt": "Mon 4 Jan, 9am",
+   "about": "A two-form-entry primary for ages 4–11 in a purpose-built building near Huddersfield town centre, with a Forest School, immersion room and dance studio. It is part of South Pennine Academies (11 schools across Calderdale, Kirklees and Oldham), and the school says Ofsted graded it Good in all areas in January 2023.",
+   "extra": "Starts as soon as possible; year group not stated. Suitable for ECTs. Interviews Wed 13 Jan. Apply online via MyNewTerm; contact Zakia Akhtar on 01484 240338.",
+   "url": "https://mynewterm.com/jobs/145236/EDV-2026-BPA-62414",
+   "web": "https://www.bramblesprimaryacademy.org/"
+  },
+  {
+   "title": "Primary School Classroom Teacher",
+   "school": "Bury Grammar School",
+   "place": "Bridge Road, Bury BL9 0HH",
+   "ll": [
+    53.5935,
+    -2.3025
+   ],
+   "pattern": "Full time",
+   "contract": "Fixed term (1 year)",
+   "salary": "B1–UB3 (school's own scale)",
+   "closes": "2027-01-11T09:00",
+   "closesTxt": "Mon 11 Jan, 9am",
+   "about": "An independent, selective day school family for ages 3–18 in Bury town centre, with over 1,270 pupils and a history going back 450 years. Rated 'excellent' by the Independent Schools Inspectorate.",
+   "extra": "Full time, term time only, starts Easter 2027. Previous primary class teaching experience required. Apply on the school application form with a covering letter to the Principal; interviews shortly after closing.",
+   "url": "https://www.tes.com/jobs/vacancy/primary-school-classroom-teacher-bury-2366679",
+   "fixed": true,
+   "approx": true
+  },
+  {
+   "title": "Class Teacher (Maternity Cover)",
+   "school": "St Bernadette's RC Primary School",
+   "place": "Abingdon Avenue, Whitefield, Manchester M45 8PT",
+   "ll": [
+    53.549,
+    -2.283
+   ],
+   "pattern": "Maternity cover",
+   "contract": "Fixed term (maternity cover)",
+   "salary": "M1–UPS3 (£34,069 – £52,835)",
+   "closes": "2027-01-11T23:59",
+   "closesTxt": "Mon 11 Jan",
+   "about": "A one-and-a-half-form-entry Catholic primary with a nursery in Whitefield, near Bury. It is part of the STOCCAT trust.",
+   "extra": "Full time (32.5 hours), starts 17 April 2027. Interviews week of 18 Jan. Apply online only; school office 0161 766 6098.",
+   "url": "https://www.tes.com/jobs/vacancy/class-teacher-maternity-cover-bury-2365552",
+   "alt": "https://ce1057li.webitrent.com/ce1057li_webrecruitment/wrd/run/ETREC179GF.open?WVID=38983700Dm&VACANCY_ID=1771452SMD",
+   "approx": true
+  },
+  {
    "title": "Class Teacher",
    "school": "Little London Academy",
    "place": "Meanwood Street, Leeds LS7 1SR",
@@ -207,6 +188,25 @@
    "about": "An academy just north of Leeds city centre with its own nursery, part of The GORSE Academies Trust since February 2024.",
    "extra": "The advert gives no firm closing date, so check with the school before applying: 0113 244 2457 or Recruitment@littlelondon.leeds.sch.uk. ECTs eligible; start date to be agreed.",
    "url": "https://www.tes.com/jobs/vacancy/class-teacher-leeds-2358594",
+   "alt": "https://www.tgat.org.uk/jobs",
+   "approx": true
+  },
+  {
+   "title": "Class Teacher – The Burrow (ASD provision)",
+   "school": "Little London Academy",
+   "place": "Meanwood Street, Leeds LS7 1SR",
+   "ll": [
+    53.809,
+    -1.545
+   ],
+   "pattern": "Full time",
+   "contract": "Permanent",
+   "salary": "MPR/UPR",
+   "closes": "2027-12-09T23:59",
+   "closesTxt": "date unclear (Tes shows 9 Dec 2027)",
+   "about": "The Burrow is a specialist mainstream provision inside Little London Academy for pupils with communication difficulties and autism. The academy, just north of Leeds city centre, takes children from age 3 and joined The GORSE Academies Trust in February 2024; over 70 languages are spoken there.",
+   "extra": "No firm closing date; shortlisting happens while the advert is live. Application form from tgat.org.uk/jobs (no CVs); Recruitment@littlelondon.leeds.sch.uk or 0113 244 2457. Start date to be agreed.",
+   "url": "https://www.tes.com/jobs/vacancy/class-teacher-the-burrow-leeds-2366991",
    "alt": "https://www.tgat.org.uk/jobs",
    "approx": true
   }
